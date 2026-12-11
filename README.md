@@ -24,10 +24,11 @@
 git status
 git add .
 git commit -m "Update project files"
-git log --oneline```
+git log --oneline
+```
 
 
-###### [Условие лабораторной работы](https://bzzzil.io/tiiit/2026/lab06.pdf)
+[Условие лабораторной работы](https://bzzzil.io/tiiit/2026/lab06.pdf)
 
 
 
